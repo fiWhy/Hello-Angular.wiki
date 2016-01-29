@@ -22,4 +22,4 @@ To work with header menu, you need to make changes in [menu service](https://git
             ]
 
 You can use this service to load another menu data.
-Just change menu.service.js and /resource/menu.resource.js files.
+Just change [menu.service.js](https://github.com/fiWhy/Hello-Angular/blob/master/app/core/services/menu/menu.service.js) and [menu.resource.js](https://github.com/fiWhy/Hello-Angular/blob/master/app/core/services/menu/resource/menu.resource.js) files.
